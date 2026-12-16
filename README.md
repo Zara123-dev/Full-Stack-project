@@ -2,7 +2,7 @@
 
 **EverNest Realty CRM** is a foundation-level commercial real-estate CRM web application. It features three role-based portals (Admin, Manager, and Sales Representative), a database layer powered by Node.js/Express and Prisma ORM (targeting MySQL), an Excel lead import system with validation, and an enterprise UI styled after dark navy dashboard design systems.
 
----
+--- 
 
 ## 🚀 Key Features (V1 Scope)
 
