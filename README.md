@@ -241,3 +241,4 @@ The V1 architecture has been designed with modular extensions in mind. The follo
 - Active Offer & Price Negotiation Approvals
 - Sales Commission Calculator & Performance Leaderboards
 - Automated Email / WhatsApp Notifications
+.
